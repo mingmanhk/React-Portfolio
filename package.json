@@ -9,18 +9,18 @@
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.133.0",
-    "@axe-core/playwright": "^4.13.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-react": "^6.1.2",
     "eslint": "^10.12.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.7",
+    "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.13.0",
     "opencc-js": "^1.4.2",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
     "playwright-core": "^1.64.0",
-    "vite": "^8.3.4"
+    "vite": "^8.4.0"
   },
   "scripts": {
     "start": "vite",
